@@ -55,3 +55,17 @@ async function fetchJoke() {
 		console.error(error);
 	}
 }
+
+document.addEventListener("DOMContentLoaded", ()=> {})
+const loggedInUser =localStorage.getItem("loggedInUser");
+if (!loggedInUser) {
+
+window.location.href="login.html"
+
+	
+} else 
+  
+  document.getElementById("logout").addEventListener("click", function () {
+	localStorage.getItem("loggedInUser");
+	window.location.href = "login.html";
+  }); 

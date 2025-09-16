@@ -1,6 +1,7 @@
 body {
-	color: rgb(121, 5, 5);
+	color: rgb(52, 81, 246);
 	font-family: "Berkshire Swash", cursive;
+	background-image: url(pexels-ryank-19696348.jpg);
 }
 
 button {
@@ -34,7 +35,7 @@ select {
 
 #title,
 label {
-	text-shadow: -1px -1px 3px red, 1px 2px 1px black;
+	text-shadow: -1px -1px 3px rgb(0, 204, 255), 1px 2px 1px black;
 	padding: 5px;
 	width: 100%;
 }
@@ -46,3 +47,21 @@ label {
 	text-shadow: 1px 1px 1px rgba(255, 0, 0, 0.9);
 	padding: 25px;
 }
+
+	#container{
+		background:url(pexels-ryank-19696348.jpg);
+		width: 300px;
+		text-align: center;
+		margin: 0% auto;
+		padding: 25px;
+		background-size: cover;
+		box-shadow: 10px 10px 10px;
+
+	}
+
+	#Nav{
+		word-spacing: 540px;
+		color: aqua;
+		font-size: x-large;
+
+	}
